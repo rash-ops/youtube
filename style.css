@@ -59,15 +59,17 @@ h1, h2, h3, h4 {
 }
 
 /* Fullscreen video background */
-/* #bg-video {
+#bg-video {
   position: fixed;
   right: 0;
+  left: 0;
+  top: 0;
   bottom: 0;
   min-width: 100%;
   min-height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   z-index: -1;
-} */
+}
 
 /* Content styling */
 .content {
@@ -92,7 +94,7 @@ nav {
     width: 100%;
     top: 0;
     z-index: 1000;
-    background: rgba(5, 5, 5, 0.8);
+    background: rgba(4, 35, 46, 0.8);
     backdrop-filter: blur(10px);
 }
 
@@ -501,7 +503,7 @@ nav {
     width: 45px;
     height: 45px;
     border-radius: 50%;
-    background: rgba(255,255,255,0.05);
+    background: rgba(180, 23, 122, 0.05);
     display: flex;
     justify-content: center;
     align-items: center;
